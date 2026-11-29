@@ -88,6 +88,7 @@ metadata:
     app: task-manager-backend-v2
     version: v2
 spec:
+  type: ClusterIP
   selector:
     app: task-manager-backend-v2
     version: v2
